@@ -1,0 +1,49 @@
+body{
+    background-color: #202020;
+    color: whitesmoke;
+    font-size: 25px;
+}
+
+.navbar {
+    background:#404040;
+    padding: 5px 0px;
+}
+
+.navbar ul{
+    display:flex;
+    justify-content: space-between;
+}
+
+.navbar li{
+    list-style: none;
+}
+.navbar ul li a{
+    color:#fff;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover{
+    color: aquamarine;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 10;
+
+}
+
+.card{
+    background-color: #312021;
+    color: yellow;
+    padding: 10px;
+    margin-bottom: 2px;
+
+}
+
+.input{
+    background-color: wheat;
+    padding: 10px;
+    text-align: center;
+    display: block;
+}
